@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <linearGradient id="accentLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10A37F"/>
+      <stop offset="100%" stop-color="#10A37F" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="accentRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D4F" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FF4D4F"/>
+    </linearGradient>
+
+    <linearGradient id="connector" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10A37F"/>
+      <stop offset="50%" stop-color="#A371F7"/>
+      <stop offset="100%" stop-color="#FF4D4F"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262D" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Top + bottom accent bars -->
+  <rect x="0" y="0" width="1280" height="3" fill="url(#connector)"/>
+  <rect x="0" y="317" width="1280" height="3" fill="url(#connector)"/>
+
+  <!-- Side accent gradients -->
+  <rect x="0" y="3" width="200" height="314" fill="url(#accentLeft)" opacity="0.08"/>
+  <rect x="1080" y="3" width="200" height="314" fill="url(#accentRight)" opacity="0.08"/>
+
+  <!-- Pipeline visualization (center) -->
+  <g transform="translate(640, 105)">
+    <!-- GPT Image 2 box -->
+    <g transform="translate(-220, 0)">
+      <rect x="-70" y="-25" width="140" height="50" rx="6" fill="#10A37F" opacity="0.15" stroke="#10A37F" stroke-width="1.5"/>
+      <text x="0" y="-3" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="11" font-weight="700" fill="#10A37F" letter-spacing="1.5">GPT IMAGE 2</text>
+      <text x="0" y="13" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="9" fill="#8B949E" letter-spacing="1">STORYBOARD</text>
+    </g>
+
+    <!-- Arrow 1 -->
+    <g transform="translate(-100, 0)">
+      <line x1="-20" y1="0" x2="20" y2="0" stroke="url(#connector)" stroke-width="2"/>
+      <polygon points="20,0 14,-4 14,4" fill="#A371F7"/>
+    </g>
+
+    <!-- Seedance 2.0 box -->
+    <g transform="translate(0, 0)">
+      <rect x="-80" y="-25" width="160" height="50" rx="6" fill="#FF4D4F" opacity="0.15" stroke="#FF4D4F" stroke-width="1.5"/>
+      <text x="0" y="-3" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="11" font-weight="700" fill="#FF4D4F" letter-spacing="1.5">SEEDANCE 2.0</text>
+      <text x="0" y="13" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="9" fill="#8B949E" letter-spacing="1">MOTION + AUDIO</text>
+    </g>
+
+    <!-- Arrow 2 -->
+    <g transform="translate(110, 0)">
+      <line x1="-20" y1="0" x2="20" y2="0" stroke="url(#connector)" stroke-width="2"/>
+      <polygon points="20,0 14,-4 14,4" fill="#FFB000"/>
+    </g>
+
+    <!-- Output box -->
+    <g transform="translate(220, 0)">
+      <rect x="-70" y="-25" width="140" height="50" rx="6" fill="#FFB000" opacity="0.15" stroke="#FFB000" stroke-width="1.5"/>
+      <text x="0" y="-3" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFB000" letter-spacing="1.5">VIRAL OUTPUT</text>
+      <text x="0" y="13" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="9" fill="#8B949E" letter-spacing="1">15S · 2K · NATIVE AUDIO</text>
+    </g>
+  </g>
+
+  <!-- Title section -->
+  <g text-anchor="middle">
+    <!-- Main title -->
+    <text x="640" y="195" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif"
+          font-size="36" font-weight="900" fill="#F0F6FC" letter-spacing="-0.5">
+      GPT IMAGE 2 × SEEDANCE 2.0
+    </text>
+
+    <!-- Subtitle -->
+    <text x="640" y="225" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif"
+          font-size="16" font-weight="600" fill="#8B949E" letter-spacing="1.5">
+      THE GLOBAL PLAYBOOK · WEEKLY DROPS · PRO TECHNIQUES
+    </text>
+
+    <!-- Tags row -->
+    <g transform="translate(640, 268)" font-family="-apple-system, system-ui, sans-serif"
+       font-size="10" font-weight="600" fill="#8B949E" letter-spacing="2">
+      <text x="0" y="0">VIRAL TRENDS  ·  TIMESTAMP CUTS  ·  AUDIO CHOREOGRAPHY  ·  QUAD-MODAL  ·  MULTI-ENGINE</text>
+    </g>
+  </g>
+</svg>
